@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf Lessons - Hole Inn One Resort</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Golf Lessons at Hole Inn One Resort</h1>
+</header>
+
+<div class="content">
+    <h2>Types of lessons we offer</h2>
+    <p>We offer a variety of golf lessons to suit all levels, from beginners to professionals. </p>
+
+    <h3>Lessons for beginners</h3>
+    <p>These lessons are for people who want to learn the basics of golf, such as how to hold a stick and stand correctly. </p>
+
+    <h3>Intermediate level lessons</h3>
+    <p>These lessons are designed for people who possess the basics of golf and want to improve their skills. </p>
+
+    <h3>Lessons for professionals</h3>
+    <p>Advanced lessons aimed at improving performance in matches and competitions.</p>
+
+    <h3> group or private lessons</h3>
+    <p>You can choose to have an individual lesson with a specialist instructor or join a group lesson with a group of trainees. </p>
+
+    <h2>Prices</h2>
+    <table>
+        <tr>
+            <th>Lesson Type</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Individual lesson</td>
+            <td>150$ / hour</td>
+        </tr>
+        <tr>
+            <td>Group lesson (5 people)</td>
+            <td>100 $ / person / hour</td>
+        </tr>
+        <tr>
+            <td>Private lesson for children</td>
+            <td>120 $ / Hour</td>
+        </tr>
+    </table>
+
+    <h2>Book a golf lesson</h2>
+    <form>
+        <label for="lesson-type">Lesson Type:</label><br>
+        <select id="lesson-type" name="lesson-type">
+            <option value="beginner"> Beginner</option>
+            <option value="intermediate">Intermediate level</option>
+            <option value="advanced">Professional</option>
+        </select><br><br>
+
+        <label for="time">Lesson time:</label><br>
+        <input type="datetime-local" id="time" name="time" required><br><br>
+
+        <button type="submit">Book Now</button>
+    </form>
+</div>
+<!-- زر العودة إلى الصفحة الرئيسية -->
+<div class="back-btn">
+    <a href="home.html"><button>Back to Home Page</button></a>
+</div>
+
+<footer>
+    <p>&copy;2025;All In One Resort - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
